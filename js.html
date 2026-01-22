@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡単なJSの動作</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        #box {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 20px auto;
+        }
+		button {
+		width: 150px;
+		height: 50px;
+		transition: 0.3s; /* なめらかな変化 */
+		}
+
+		button:hover {
+			width: 180px; /* カーソルが乗ったときにサイズUP */
+		height: 60px;
+		}
+    </style>
+</head>
+<body>
+
+    <div id="box"></div>
+    <button onclick="changeColor()">色を変える</button>
+
+    <script>
+        function changeColor() {
+            const box = document.getElementById("box");
+            box.style.backgroundColor = box.style.backgroundColor === "lightblue" ? "lightcoral" : "lightblue";
+        }
+    </script>
+
+</body>
+</html>
